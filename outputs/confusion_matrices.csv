@@ -1,0 +1,8 @@
+model,TN,FP,FN,TP
+Logistic Regression,158,135,170,137
+Decision Tree,143,150,149,158
+Random Forest,121,172,138,169
+SVM,71,222,71,236
+XGBoost,142,151,156,151
+LightGBM,150,143,151,156
+CatBoost,142,151,153,154

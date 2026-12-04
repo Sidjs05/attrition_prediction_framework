@@ -1,0 +1,118 @@
+,mean_abs_shap
+Age,0.11709687950221552
+EmployeeClassificationType_Temporary,0.07765413277330543
+Current Employee Rating,0.05011028087141835
+EmployeeType_Contract,0.025976232064719666
+Title_Production Technician II,0.02422046981381
+JobFunctionDescription_Technician,0.01741810746176716
+Division_Field Operations,0.016100703499036775
+BusinessUnit_CCDR,0.015601789568746692
+JobFunctionDescription_Project Manager,0.013995629251181191
+JobFunctionDescription_infrequent_sklearn,0.013878198387558535
+Division_General - Con,0.013862952787650462
+EmployeeClassificationType_Part-Time,0.012912119482221074
+Division_General - Sga,0.01228827859128978
+JobFunctionDescription_Coordinator,0.011706611283357508
+PayZone_Zone C,0.011632353452070216
+Performance Score,0.011455885851152136
+PayZone_Zone A,0.011200679468240294
+PayZone_Zone B,0.011015286905590222
+EmployeeClassificationType_Full-Time,0.010298550772798582
+BusinessUnit_PL,0.010187961621550974
+EmployeeType_Full-Time,0.009953885622285007
+BusinessUnit_SVG,0.00990183241872278
+Title_Production Manager,0.009724060210848602
+BusinessUnit_NEL,0.009350304754393437
+JobFunctionDescription_Engineer,0.009288054587368894
+JobFunctionDescription_Supervisor,0.008597438526462749
+Title_Production Technician I,0.008563227585658341
+Division_Wireline Construction,0.00845651596061212
+JobFunctionDescription_Laborer,0.008430710224482033
+BusinessUnit_PYZ,0.008360350633416563
+DepartmentType_Production,0.007769093138252861
+JobFunctionDescription_Manager,0.006969796541664223
+BusinessUnit_TNS,0.006921050588255948
+Division_Project Management - Con,0.006799728999046241
+EmployeeType_Part-Time,0.006724287420757357
+Title_BI Developer,0.0066648079914158435
+Division_Engineers,0.006373398817790833
+Division_People Services,0.006311829811124182
+BusinessUnit_MSC,0.005764112496036032
+BusinessUnit_BPC,0.005685784141723665
+Title_infrequent_sklearn,0.005249611515928913
+BusinessUnit_WBL,0.005109704182320314
+State_MA,0.004795120803876995
+JobFunctionDescription_Administrative,0.004548558644605031
+BusinessUnit_EW,0.004454692138878414
+DepartmentType_Executive Office,0.004414867970718977
+Division_Aerial,0.004387270791759723
+Division_Fielders,0.004248451601499426
+DepartmentType_Admin Offices,0.004181324707410473
+Division_Billable Consultants,0.0038485420803277
+State_KY,0.0037636565754470327
+JobFunctionDescription_Lineman,0.003672509273579747
+JobFunctionDescription_Foreman,0.003613836708134104
+Division_General - Eng,0.0035967457181975515
+JobFunctionDescription_Operator,0.003579070430415637
+JobFunctionDescription_Clerk,0.0034770504748068893
+Title_Senior BI Developer,0.0033821398065631485
+State_ID,0.003346498583148653
+Division_Catv,0.0032080273110327256
+JobFunctionDescription_Vp,0.003073300985908695
+JobFunctionDescription_Director,0.002967189603460046
+Division_Yard (Material Handling),0.0028978985026582357
+JobFunctionDescription_Tower Hand,0.002825465662338382
+Title_Data Analyst,0.0026136973270837124
+Title_Software Engineer,0.0025414507322354036
+JobFunctionDescription_Groundman,0.002445212927618147
+Title_Sr. Network Engineer,0.002206321705728819
+Title_Area Sales Manager,0.0021179061550605067
+Title_IT Support,0.002113299356015685
+JobFunctionDescription_Flagger,0.002112689024584993
+DepartmentType_Sales,0.002012879245796512
+DepartmentType_IT/IS,0.0019979525570336027
+Title_Network Engineer,0.001751710378593104
+Division_Wireless,0.001528789438158471
+Division_Finance & Accounting,0.0014358553929312435
+State_TX,0.0014139551647697562
+State_CO,0.0014014606295340737
+JobFunctionDescription_Splicer,0.0013658800295878327
+JobFunctionDescription_Administrator,0.0013631238359698347
+Division_Isp,0.00127524486311726
+State_WA,0.0011663497557476302
+Division_Splicing,0.0010973393579713617
+Division_Executive,0.0010921811540667006
+JobFunctionDescription_Administration,0.0008690449778242826
+DepartmentType_Software Engineering,0.000816152859751109
+JobFunctionDescription_Driver,0.0007501627224483069
+JobFunctionDescription_Intern,0.000732292977695047
+State_infrequent_sklearn,0.0006883026136696843
+JobFunctionDescription_Safety,0.0006585118901501727
+Title_Sr. Accountant,0.0006467814266002551
+JobFunctionDescription_Construction Manager,0.0006156417707965767
+Division_infrequent_sklearn,0.0005460231499763188
+JobFunctionDescription_Specialist,0.0005398879792468197
+Division_Technology / It,0.0005166265333825708
+Title_Sales Manager,0.0005039985025148397
+JobFunctionDescription_Runner,0.0004937342219880267
+State_TN,0.0004759685987365202
+State_AZ,0.00045245196113740836
+JobFunctionDescription_Driller,0.00032356243912750953
+Division_Underground,0.00032249950093554697
+Title_IT Director,0.00028798197749227764
+Title_IT Manager - DB,0.00028562212345772
+JobFunctionDescription_Locator,0.0002824913586723527
+Title_BI Director,0.0
+Title_Accountant I,0.0
+Title_Shared Services Manager,0.0
+Title_Administrative Assistant,0.0
+Title_Database Administrator,0.0
+Division_Shop (Fleet),0.0
+JobFunctionDescription_Assistant,0.0
+State_CT,0.0
+State_IN,0.0
+State_PA,0.0
+Division_Project Management - Eng,0.0
+JobFunctionDescription_Drafter,0.0
+JobFunctionDescription_Shop,0.0
+JobFunctionDescription_Mechanic,0.0

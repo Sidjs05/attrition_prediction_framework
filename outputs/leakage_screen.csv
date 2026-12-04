@@ -1,0 +1,22 @@
+feature,single_feature_auc,used_in_model,flag
+TerminationDescription,1.0,False,LEAKAGE
+TerminationType,1.0,False,LEAKAGE
+EmployeeStatus,0.6767856762683357,False,
+PayZone,0.5067488900498567,True,
+LocationCode,0.5066195018163079,False,
+EmployeeClassificationType,0.5062388615537696,True,
+DepartmentType,0.5050168139230682,True,
+MaritalDesc,0.5022857877214741,False,
+DOB,0.5,False,
+StartDate,0.49934853420195446,False,
+Title,0.4989942181287512,True,
+Age,0.49643160536737146,True,
+JobFunctionDescription,0.49624806228331914,True,
+Division,0.49349080180444804,True,
+State,0.4931946475998494,True,
+RaceDesc,0.4874894823590864,False,
+GenderCode,0.4844151262725559,False,
+Current Employee Rating,0.4799793144162683,True,
+BusinessUnit,0.4793695242410621,True,
+Performance Score,0.4737196001851903,True,
+EmployeeType,0.47160696342660857,True,

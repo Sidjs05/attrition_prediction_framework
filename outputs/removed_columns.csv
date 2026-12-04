@@ -1,0 +1,16 @@
+column,reason removed
+EmpID,identifier
+FirstName,identifier
+LastName,identifier
+ADEmail,identifier
+Supervisor,identifier
+StartDate,date (ExitDate defines the target; DOB replaced by Age; StartDate -> tenure needs exit date)
+ExitDate,date (ExitDate defines the target; DOB replaced by Age; StartDate -> tenure needs exit date)
+DOB,date (ExitDate defines the target; DOB replaced by Age; StartDate -> tenure needs exit date)
+TerminationType,describes the exit (target leakage)
+TerminationDescription,describes the exit (target leakage)
+EmployeeStatus,describes the exit (target leakage)
+GenderCode,protected characteristic (ethics)
+RaceDesc,protected characteristic (ethics)
+MaritalDesc,protected characteristic (ethics)
+LocationCode,near-unique (2821 distinct values)

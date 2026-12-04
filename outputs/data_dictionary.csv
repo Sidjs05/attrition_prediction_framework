@@ -1,0 +1,27 @@
+,dtype,missing,missing_%,unique
+EmpID,int64,0,0.0,3000
+FirstName,object,0,0.0,1597
+LastName,object,0,0.0,1137
+StartDate,object,0,0.0,1496
+ExitDate,object,1467,48.9,820
+Title,object,0,0.0,32
+Supervisor,object,0,0.0,2952
+ADEmail,object,0,0.0,2998
+BusinessUnit,object,0,0.0,10
+EmployeeStatus,object,0,0.0,5
+EmployeeType,object,0,0.0,3
+PayZone,object,0,0.0,3
+EmployeeClassificationType,object,0,0.0,3
+TerminationType,object,0,0.0,5
+TerminationDescription,object,1467,48.9,1533
+DepartmentType,object,0,0.0,6
+Division,object,0,0.0,25
+DOB,object,0,0.0,2800
+State,object,0,0.0,28
+JobFunctionDescription,object,0,0.0,83
+GenderCode,object,0,0.0,2
+LocationCode,int64,0,0.0,2821
+RaceDesc,object,0,0.0,5
+MaritalDesc,object,0,0.0,4
+Performance Score,object,0,0.0,4
+Current Employee Rating,int64,0,0.0,5

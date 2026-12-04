@@ -1,0 +1,42 @@
+{
+  "SEED": 42,
+  "KAGGLE_DATASET": "ravindrasinghrana/employeedataset",
+  "LOCAL_CSV": null,
+  "TEST_SIZE": 0.2,
+  "CV_FOLDS": 5,
+  "REFIT_METRIC": "f1",
+  "LEAKAGE_AUC_THRESHOLD": 0.85,
+  "MIN_CATEGORY_FREQ": 10,
+  "MAX_UNIQUE_RATIO": 0.5,
+  "EXCLUDE_PROTECTED": true,
+  "ID_COLUMNS": [
+    "EmpID",
+    "FirstName",
+    "LastName",
+    "ADEmail",
+    "Supervisor"
+  ],
+  "DATE_COLUMNS": [
+    "StartDate",
+    "ExitDate",
+    "DOB"
+  ],
+  "OUTCOME_COLUMNS": [
+    "TerminationType",
+    "TerminationDescription",
+    "EmployeeStatus"
+  ],
+  "PROTECTED_COLUMNS": [
+    "GenderCode",
+    "RaceDesc",
+    "MaritalDesc"
+  ],
+  "ORDINAL_COLUMNS": {
+    "Performance Score": [
+      "PIP",
+      "Needs Improvement",
+      "Fully Meets",
+      "Exceeds"
+    ]
+  }
+}

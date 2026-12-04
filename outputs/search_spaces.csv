@@ -1,0 +1,8 @@
+model,grid,combinations
+Logistic Regression,"{'C': [0.01, 0.1, 1, 10], 'penalty': ['l2']}",4
+Decision Tree,"{'max_depth': [3, 5, 8, None], 'min_samples_leaf': [1, 10, 30], 'criterion': ['gini', 'entropy']}",24
+Random Forest,"{'n_estimators': [200, 500], 'max_depth': [8, None], 'min_samples_leaf': [1, 5]}",8
+SVM,"{'C': [0.1, 1, 10], 'gamma': ['scale', 0.01], 'kernel': ['rbf']}",6
+XGBoost,"{'n_estimators': [200, 400], 'max_depth': [3, 6], 'learning_rate': [0.05, 0.1], 'subsample': [0.8]}",8
+LightGBM,"{'n_estimators': [200, 400], 'num_leaves': [15, 31], 'learning_rate': [0.05, 0.1]}",8
+CatBoost,"{'iterations': [300, 600], 'depth': [4, 6], 'learning_rate': [0.05, 0.1]}",8

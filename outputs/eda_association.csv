@@ -1,0 +1,16 @@
+feature,measure,value
+JobFunctionDescription,Cramér's V,0.14784953305306975
+Title,Cramér's V,0.09382116453421305
+State,Cramér's V,0.08530102217914615
+Division,Cramér's V,0.0835300348453762
+DepartmentType,Cramér's V,0.06377695447594736
+BusinessUnit,Cramér's V,0.043867789278238346
+EmployeeClassificationType,Cramér's V,0.03393283727100705
+PayZone,Cramér's V,0.02239129636910476
+MaritalDesc,Cramér's V,0.022128638346701146
+RaceDesc,Cramér's V,0.0211439286445413
+Performance Score,Cramér's V,0.008150540196500664
+Current Employee Rating,|point-biserial r|,0.007570988617647876
+GenderCode,Cramér's V,0.007387017961687962
+EmployeeType,Cramér's V,0.005172365072826284
+Age,|point-biserial r|,0.0031317757077675306

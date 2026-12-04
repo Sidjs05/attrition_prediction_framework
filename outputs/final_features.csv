@@ -1,0 +1,13 @@
+feature,type,distinct_values
+Title,nominal,31
+BusinessUnit,nominal,10
+EmployeeType,nominal,3
+PayZone,nominal,3
+EmployeeClassificationType,nominal,3
+DepartmentType,nominal,6
+Division,nominal,25
+State,nominal,28
+JobFunctionDescription,nominal,83
+Performance Score,ordinal,4
+Current Employee Rating,numeric,5
+Age,numeric,596

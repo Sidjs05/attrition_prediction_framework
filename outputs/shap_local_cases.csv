@@ -1,0 +1,3 @@
+case,test_row,p_leave,actual,top1,top2,top3,top4,top5
+leaver,1,1.0,1,EmployeeType_Contract (+0.169),Current Employee Rating (+0.132),EmployeeClassificationType_Part-Time (+0.100),PayZone_Zone B (+0.097),EmployeeClassificationType_Temporary (+0.068)
+stayer,2,0.0,0,EmployeeClassificationType_Temporary (-0.192),Age (-0.155),PayZone_Zone A (-0.088),Current Employee Rating (+0.035),BusinessUnit_CCDR (-0.025)
