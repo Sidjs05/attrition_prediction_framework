@@ -27,7 +27,7 @@ The notebook downloads it automatically using KaggleHub.
    pip install notebook numpy pandas matplotlib seaborn scikit-learn imbalanced-learn xgboost lightgbm catboost shap kagglehub
    ```
 3. Start Jupyter with `jupyter notebook`.
-4. Open `Attrition_Prediction_Framework.ipynb` and run all cells.
+4. Open `Siddanta_Attrition_Prediction_Framework.ipynb` and run all cells.
 
 ## If the dataset download fails
 
