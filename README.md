@@ -11,7 +11,7 @@ The notebook downloads it automatically using KaggleHub.
 
 ## Run in Google Colab
 
-1. Download `Attrition_Prediction_Framework.ipynb` from this repository.
+1. Download `Siddanta_Attrition_Prediction_Framework.ipynb` from this repository.
 2. In [Google Colab](https://colab.research.google.com), choose **File > Upload notebook**.
 3. Make sure this has been run in a cell at the top:
    ```
